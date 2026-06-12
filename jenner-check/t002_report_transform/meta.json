@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_report_transform",
+  "source_file": "report_transform_datasource.sas",
+  "source_blob_sha": "012bb73cadd2c4105855dbd99a30845534cdfdd7",
+  "source_commit": "9e9765816a6c54f438c532547e641f9822e7140b",
+  "tier": "real_data",
+  "notes": "Exercises the PROC SQL response-inspection pattern from report_transform_datasource.sas. Original POSTs to /reportTransforms/dataMappedReports and queries tranFile.alldata for errorMessages and messages. Mock alldata dataset with same column structure (p1, p2, value) replaces the HTTP response; all PROC SQL queries and DATA step run unchanged."
+}

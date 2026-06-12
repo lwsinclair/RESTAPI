@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_get_report_path",
+  "source_file": "get_report_path.sas",
+  "source_blob_sha": "9bb568fd3fa294b21e0c94d788527368ff6c8794",
+  "source_commit": "9e9765816a6c54f438c532547e641f9822e7140b",
+  "tier": "real_data",
+  "notes": "Extracts the save_VA_Report_Path macro from get_report_path.sas. Original queries SAS Viya /reports/reports and /folders/ancestors REST APIs. Mock datasets replace the HTTP responses (report list + folder hierarchy); the macro's SQL path-building and DATA step update logic run unchanged. Output: PROC PRINT of 3 reports with assembled folder paths."
+}

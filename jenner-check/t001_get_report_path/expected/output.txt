@@ -1,0 +1,7 @@
+
+  Obs                             RPTPATH              NAME                                                  RPTID  CREATEDBY             CREATEDAT          LASTMODIFIED
+-----  ----------------------------------  ----------------  -----------------------------------------------------  ---------  --------------------  --------------------
+    1  /SAS Content/SAS Content/Reports    Sales Dashboard   /reports/reports/b1c2d3e4-f001-4001-a001-111111111111  sbjciw     2021-01-10T08:00:00Z  2021-03-01T10:00:00Z
+    2  /SAS Content/SAS Content/Shared     Report 2          /reports/reports/b1c2d3e4-f002-4002-a002-222222222222  sbjciw     2021-02-15T09:00:00Z  2021-03-02T11:00:00Z
+    3  /SAS Content/SAS Content/Analytics  Inventory Report  /reports/reports/b1c2d3e4-f003-4003-a003-333333333333  analyst1   2020-11-05T07:00:00Z  2021-01-20T14:00:00Z
+
