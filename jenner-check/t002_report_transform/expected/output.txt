@@ -1,0 +1,13 @@
+           p1     p2  value
+-------------  -----  -----
+errorMessages  count      0
+      p1       p2                                        value
+--------  -------  -------------------------------------------
+messages  ordinal                                            1
+messages     text  Data source mapping completed successfully.
+messages  ordinal                                            2
+messages     text   Replaced 3 column labels in result report.
+              p1                                                  value
+----------------  -----------------------------------------------------
+ resultReportUri  /reports/reports/abc123de-0000-0000-0000-000000000001
+resultReportName                                   Transformed Report 1
